@@ -15,3 +15,8 @@ Welcome to the minesweeper
 * Clock showing challenge time
 
 ![Clock](https://user-images.githubusercontent.com/43282496/188935296-665508e0-8ee0-4c60-906b-7c8699c37489.png)
+
+* Playing area
+
+![Playing area](https://user-images.githubusercontent.com/43282496/188935471-e2b861d5-7bdc-46ba-b880-187122d4baa8.png)
+
