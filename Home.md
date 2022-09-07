@@ -1,4 +1,5 @@
 Welcome to the minesweeper
 
-![Minesweeper](https://user-images.githubusercontent.com/43282496/188923243-313df6eb-16ca-4c49-a3ac-121531dd23d2.png)
+![Minesweeper](https://user-images.githubusercontent.com/43282496/188933627-a0f5271b-de84-437e-88c5-4cd432fd1c2d.png)
+
 
