@@ -4,3 +4,5 @@ Welcome to the minesweeper
 
 ### Help
 
+* Number of flags remaining
+![Marked Flags](https://user-images.githubusercontent.com/43282496/188934124-740f05b8-8a44-4533-b9c4-bf5f1f04d0c9.png)
