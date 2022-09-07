@@ -1,8 +1,10 @@
 Welcome to the minesweeper
 
+Simplified game of web page game Minesweeper using vanilla JavaScript.
+
 ![Minesweeper](https://user-images.githubusercontent.com/43282496/188933627-a0f5271b-de84-437e-88c5-4cd432fd1c2d.png)
 
-### Help
+### On screen
 
 * Number of flags remaining
 
@@ -20,3 +22,10 @@ Welcome to the minesweeper
 
 ![Playing area](https://user-images.githubusercontent.com/43282496/188935471-e2b861d5-7bdc-46ba-b880-187122d4baa8.png)
 
+### Game Play
+
+* Mouse left-click for open square.
+
+* Mouse right-click for marking flag on expect a bomb square.
+
+* Mouse left-double click on each checked bomb number squares for auto open nearby.
