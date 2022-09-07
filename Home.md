@@ -12,3 +12,6 @@ Welcome to the minesweeper
 
 ![Status indicator](https://user-images.githubusercontent.com/43282496/188934765-d66fbcb7-b91e-4dec-9abd-cbc0b56f379a.png)
 
+* Clock showing challenge time
+
+![Clock](https://user-images.githubusercontent.com/43282496/188935296-665508e0-8ee0-4c60-906b-7c8699c37489.png)
