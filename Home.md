@@ -7,3 +7,8 @@ Welcome to the minesweeper
 * Number of flags remaining
 
 ![Marked Flags](https://user-images.githubusercontent.com/43282496/188934124-740f05b8-8a44-4533-b9c4-bf5f1f04d0c9.png)
+
+* Status indicator, renew button
+
+![Status indicator](https://user-images.githubusercontent.com/43282496/188934765-d66fbcb7-b91e-4dec-9abd-cbc0b56f379a.png)
+
